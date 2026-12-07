@@ -9,4 +9,9 @@ public record LoginRequest (
 
     @NotBlank(message = "Hasło jest wymagane")
     String password
-) {}
+) {
+    @Override
+    public String toString() {
+        return "LoginRequest[username=" + username + ", password=****]";
+    }
+}
