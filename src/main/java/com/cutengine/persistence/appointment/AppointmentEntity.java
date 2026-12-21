@@ -1,5 +1,7 @@
-package com.cutengine.entity;
+package com.cutengine.persistence.appointment;
 
+import com.cutengine.entity.Stylist;
+import com.cutengine.entity.User;
 import jakarta.persistence.*;
 import lombok.AccessLevel;
 import lombok.Getter;
@@ -14,7 +16,7 @@ import java.time.LocalDateTime;
 @Entity
 @Table(name = "appointments")
 @NoArgsConstructor(access = AccessLevel.PROTECTED)
-public class Appointment {
+public class AppointmentEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -50,7 +52,7 @@ public class Appointment {
         SCHEDULED, COMPLETED, CANCELLED
     }
 
-    public Appointment(User customer, Stylist stylist, LocalDateTime startsAt, LocalDateTime endsAt, String notes, Status status) {
+    public AppointmentEntity(User customer, Stylist stylist, LocalDateTime startsAt, LocalDateTime endsAt, String notes, Status status) {
         this.customer = customer;
         this.stylist = stylist;
         this.startsAt = startsAt;

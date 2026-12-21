@@ -1,4 +1,4 @@
-package com.cutengine.domain;
+package com.cutengine.domain.appointment;
 
 import java.util.Optional;
 
