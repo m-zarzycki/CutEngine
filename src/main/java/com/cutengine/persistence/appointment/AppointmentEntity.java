@@ -60,4 +60,16 @@ public class AppointmentEntity {
         this.notes = notes;
         this.status = status;
     }
+
+    void update(
+            LocalDateTime startsAt,
+            LocalDateTime endsAt,
+            String notes,
+            Status status
+    ) {
+        this.startsAt = startsAt;
+        this.endsAt = endsAt;
+        this.notes = notes;
+        this.status = status;
+    }
 }
